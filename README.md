@@ -228,6 +228,7 @@ Blogs from the Rspack team:
 
 English blogs:
 
+- [2026-12] [How Next.js resolves 'react' and why layers matter for Module Federation](https://x.com/nstlopez/status/2132468137899766180)
 - [2026-12] [Migrating From Webpack to Rspack: 60× Faster Dev Startup](https://mallikcheripally.com/work/build-migration)
 - [2026-11] [Rails + Rspack: esbuild speed, webpack features, one command](https://dev.to/tungnt1203/rails-rspack-esbuild-speed-webpack-features-one-command-4652)
 - [2026-10] [Publishing a JavaScript Library With Rslib](https://blog.openreplay.com/publish-javascript-library-rslib/)
