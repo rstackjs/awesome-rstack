@@ -69,6 +69,7 @@ Upper-level frameworks or libraries that are powered by Rspack or connected to R
 - [Extension.js](https://github.com/extension-js/extension.js): Create, develop, build, and preview browser extensions for Chrome, Firefox, and Edge with Rspack.
 - [Gemkit](https://github.com/mantou132/gem/tree/main/packages/gemkit): A Web Components application framework built on Rsbuild, with file-based routing, layouts, server data and actions, SSR, SSG, ISR and i18n.
 - [Kmi](https://github.com/kmijs/kmi): Based on Umi to provide Rspack support and other best practices.
+- [Lynxtron](https://github.com/lynx-family/lynxtron): A framework for building desktop applications with Lynx and Node.js.
 - [Meteor](https://github.com/meteor/meteor): An ultra-simple environment for building modern web applications with Rspack.
 - [Modern.js](https://modernjs.dev/): A progressive React framework for web development.
 - [next-rspack](https://rspack.rs/guide/integrations/next): Use Rspack as the bundler for Next.js.
