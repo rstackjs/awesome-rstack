@@ -193,6 +193,7 @@ Rspack and Rsbuild support most of the [unplugin](https://github.com/unplugin), 
 
 ## Rstest Utilities
 
+- [allure-rstest](https://github.com/vara855/allure-rstest): Allure reporter for Rstest, works in Node and browser mode and supports steps, attachments, labels and test plans.
 - [effect-rstest](https://github.com/Nsttt/effect-rstest): Effect test helpers for Rstest, with shared layers, test services, and property testing.
 - [path-serializer](https://github.com/rstackjs/path-serializer): A snapshot serializer that normalizes system-specific paths for stable snapshots.
 - [rstest-canvas-mock](https://github.com/rstackjs/rstest-canvas-mock): Mock the Canvas API in Rstest tests.
